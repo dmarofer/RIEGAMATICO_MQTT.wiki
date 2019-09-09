@@ -1,8 +1,8 @@
 Este es el listado de comandos que se le pueden enviar al microcontrolador tanto via puerto serie como via MQTT
 
-Via MQTT escucha los comandos en el topic cmnd/<topic>/<comando>, siendo <topic> el nombre del topic que configuremos inicialmente  via el comando correspondiente (MQTTTopic), <comando> el nombre del comando a enviar y el PAYLOAD los parametros del comando en caso de que sea un comando con parametros.
+Via MQTT escucha los comandos en el topic cmnd/$topic/$comando, siendo $topic el nombre del topic que configuremos inicialmente  via el comando correspondiente (MQTTTopic), comando el nombre del comando a enviar y el PAYLOAD los parametros del comando en caso de que sea un comando con parametros.
 
-Los comandos responderan sus mensajes en el topic stat/<topic>/<comando>
+Los comandos responderan sus mensajes en el topic stat/topic/comando
 
 El microcontrolador tambien envia informacion de telemetria periodicamente al topic tele/<topic>/INFO1
 
