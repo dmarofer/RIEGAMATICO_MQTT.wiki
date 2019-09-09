@@ -6,4 +6,6 @@
 
 ATENCION: Proyecto en desarrollo, toda la informacion cambia constantemente.
 
-Este proyecto es continuacion de otros anterioires desarrollados en Arduino (ATMEGA)
+Este proyecto es continuacion de otros anteriores desarrollados en Arduino (ATMEGA)
+
+Desarrollado en Visual Code + PlatformIO pataforma Espressif - Arduino
