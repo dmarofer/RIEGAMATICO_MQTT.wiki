@@ -12,9 +12,9 @@ Para mas informacion de la comunicaciones es recomandable suscribirse al los top
 | --- | --- | --- | --- |
 | WSsid | SSID | Wssid OK | Configurar el SSID de la WIFI |
 | WPasswd | Contraseña | Wpasswd OK | Configurar la contraseña para la WIFI |
-| MQTTSrv | HOSTNAME|IP | MQTTSrv OK | Configurar la direccion del Broker MQTT |
+| MQTTSrv | HOSTNAME/IP | MQTTSrv OK | Configurar la direccion del Broker MQTT |
 | MQTTUser | Usuario | MQTTUser OK | Configurar el usuario del Broker MQTT |
 | MQTTPasswd | Contraseña | MQTTPasswd OK | Configurar la contraseña del Broker MQTT |
 | MQTTTopic | Topic | MQTTTopic OK | Configurar la raiz de los topics MQTT del controlador Azimut |
-| SaveCom | NINGUNO | OK|ERROR | Salvar la configuracion de comunicaciones y reconectar |
+| SaveCom | NINGUNO | OK/ERROR | Salvar la configuracion de comunicaciones y reconectar |
 
