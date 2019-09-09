@@ -17,4 +17,9 @@ Para mas informacion de la comunicaciones es recomandable suscribirse al los top
 | MQTTPasswd | Contraseña | MQTTPasswd OK | Configurar la contraseña del Broker MQTT |
 | MQTTTopic | Topic | MQTTTopic OK | Configurar la raiz de los topics MQTT del controlador Azimut |
 | SaveCom | NINGUNO | OK/ERROR | Salvar la configuracion de comunicaciones y reconectar |
+| Help | NINGUNO | Ayuda | Muestra la ayuda de los comandos de comunicaciones (solo consola serie) |
+| PWMBOMBA | NINGUNO | ESTADO_JSON_RIEGOS | Inicia un trabajo de riego (mas info en apartado trabajos) |
+| TRIEGO | Tiempo(sg) | ESTADO_JSON_RIEGOS | Configura el tiempo de riego de cada parcial (mas info en apartado trabajos)|
+| TPAUSA | Tiempo(sg) | ESTADO_JSON_RIEGOS | Configurar el tiempo de pausa entre parciales (mas info en apartado trabajos) |
+| NPARCIALES | numero | ESTADO_JSON_RIEGOS | Numero de parciales del trabajo (mas info en apartado trabajos) |
 
