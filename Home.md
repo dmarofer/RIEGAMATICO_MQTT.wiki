@@ -4,6 +4,6 @@
 
 ![](imagenes/RGM3.jpg)
 
-ATENCION: Proyecto en desarrollo (ver notas de desarrollo).
+ATENCION: Proyecto en desarrollo, toda la informacion cambia constantemente.
 
 Este proyecto es continuacion de otros anterioires desarrollados en Arduino (ATMEGA)
